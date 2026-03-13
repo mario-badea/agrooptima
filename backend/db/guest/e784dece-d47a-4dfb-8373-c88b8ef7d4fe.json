@@ -1,0 +1,31 @@
+{
+  "id": "e784dece-d47a-4dfb-8373-c88b8ef7d4fe",
+  "username": "guest",
+  "name": "Cluj",
+  "area_input": {
+    "value": 5,
+    "unit": "ha"
+  },
+  "area_m2": 50000,
+  "location": {
+    "lat": 46.717269,
+    "lon": 23.510742
+  },
+  "crop": "corn",
+  "priority": "profit",
+  "fertilizer": {
+    "price_per_kg": 1.2,
+    "currency": "EUR"
+  },
+  "water": {
+    "price_per_m3": 0.5,
+    "currency": "EUR"
+  },
+  "created_at": "2026-03-13T09:59:46.061Z",
+  "last_watered_at": "2026-03-13T09:59:46.061Z",
+  "last_fertilized_at": "2026-03-13T09:59:46.061Z",
+  "planted_at": "2026-03-11T00:00:00.000Z",
+  "soil_bucket_mm": 60,
+  "crop_cycle_days": 120,
+  "shape": null
+}
